@@ -96,4 +96,4 @@ The Caltech-101 and Flowers-102 experiments run from their `main.ipynb` notebook
 
 ## Authors
 
-李軒豪 (Syuan-Hao Li), 李捷新 (Jie-Xin Li)
+李捷新 (Jie-Xin Li)
