@@ -94,8 +94,6 @@ The Caltech-101 and Flowers-102 experiments run from their `main.ipynb` notebook
 - Test on detection and segmentation tasks.
 - Study how the weight of the cosine-similarity term affects learned features.
 
-## Team and credits
+## Authors
 
-NYCU course project, Group 5 (2025): 呂茗憲, 詹智雅, 李郡益, 李捷新 (Jie-Xin Li).
-
-The DueHeadNet code and experiment scripts are based on [hibana2077/Feature-Map-Constraints-Enhance-Learning](https://github.com/hibana2077/Feature-Map-Constraints-Enhance-Learning) by 李軒豪 (Syuan-Hao Li), released under the MIT License. The original copyright notice is kept in [`LICENSE`](LICENSE).
+李軒豪 (Syuan-Hao Li), 李捷新 (Jie-Xin Li)
